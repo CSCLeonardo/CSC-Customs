@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows%2011-64%20bits-367EFA?style=for-the-badge" alt="Windows 11 de 64 bits">
-  <img src="https://img.shields.io/badge/vers%C3%A3o-1.0-903AFF?style=for-the-badge" alt="Versão 1.0">
+  <img src="https://img.shields.io/github/v/release/CSCLeonardo/CSC-Customs?style=for-the-badge&label=vers%C3%A3o&color=903AFF" alt="Versão mais recente">
   <img src="https://img.shields.io/badge/pre%C3%A7o-gr%C3%A1tis-FF29CE?style=for-the-badge" alt="Grátis">
   <img src="https://img.shields.io/badge/fase-testes-00B8BB?style=for-the-badge" alt="Fase de testes">
 </p>
@@ -31,7 +31,7 @@ O **CSC Customs** muda a cara da área de trabalho sem mudar os arquivos do Wind
 
 ## 🎵 SoundWave
 
-**Circular**, **Linear**, **Espelhado**, **Onda**, **Malha**, **Prisma** e **Trap Nation**.
+**Circular**, **Linear**, **Espelhado**, **Onda**, **Malha**, **Prisma** e **Trap Nation** (modelos Clássico e Moderno).
 
 <p align="center">
   <img src="imagens/malha.png" width="49%" alt="SoundWave na forma Malha">
