@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 300">
+<title>CSC Customs</title>
+<defs>
+<linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#191623"/><stop offset=".55" stop-color="#2b1d49"/><stop offset="1" stop-color="#191623"/></linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7A5BFF"/><stop offset="1" stop-color="#C05BFF"/></linearGradient>
+<linearGradient id="t" x1="0" y1="0" x2="2480" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00E9EC"/><stop offset=".16" stop-color="#903AFF"/><stop offset=".33" stop-color="#FF29CE"/><stop offset=".5" stop-color="#00E9EC"/><stop offset=".66" stop-color="#903AFF"/><stop offset=".83" stop-color="#FF29CE"/><stop offset="1" stop-color="#00E9EC"/><animateTransform attributeName="gradientTransform" type="translate" from="-1240 0" to="0 0" dur="9s" repeatCount="indefinite"/></linearGradient>
+<clipPath id="r"><rect width="1240" height="300" rx="22"/></clipPath>
+</defs>
+<style>
+.b{fill:url(#c);opacity:.6;transform-box:fill-box;transform-origin:50% 100%;animation:p 1.2s ease-in-out infinite alternate}
+@keyframes p{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.b{animation:none}}
+text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;text-anchor:middle}
+</style>
+<g clip-path="url(#r)"><rect width="1240" height="300" fill="url(#f)"/>
+<rect class="b" x="20.0" y="282" width="11" height="18" rx="5" style="animation-duration:1.68s;animation-delay:-0.99s"/>
+<rect class="b" x="40.3" y="281" width="11" height="19" rx="5" style="animation-duration:1.23s;animation-delay:-1.01s"/>
+<rect class="b" x="60.6" y="280" width="11" height="20" rx="5" style="animation-duration:1.76s;animation-delay:-1.27s"/>
+<rect class="b" x="80.9" y="277" width="11" height="23" rx="5" style="animation-duration:1.30s;animation-delay:-1.40s"/>
+<rect class="b" x="101.2" y="276" width="11" height="24" rx="5" style="animation-duration:1.00s;animation-delay:-1.32s"/>
+<rect class="b" x="121.5" y="274" width="11" height="26" rx="5" style="animation-duration:1.62s;animation-delay:-0.50s"/>
+<rect class="b" x="141.8" y="269" width="11" height="31" rx="5" style="animation-duration:0.92s;animation-delay:-1.12s"/>
+<rect class="b" x="162.1" y="268" width="11" height="32" rx="5" style="animation-duration:1.06s;animation-delay:-0.72s"/>
+<rect class="b" x="182.4" y="267" width="11" height="33" rx="5" style="animation-duration:0.93s;animation-delay:-1.43s"/>
+<rect class="b" x="202.7" y="269" width="11" height="31" rx="5" style="animation-duration:1.33s;animation-delay:-1.08s"/>
+<rect class="b" x="223.0" y="258" width="11" height="42" rx="5" style="animation-duration:1.17s;animation-delay:-0.17s"/>
+<rect class="b" x="243.3" y="263" width="11" height="37" rx="5" style="animation-duration:0.98s;animation-delay:-0.10s"/>
+<rect class="b" x="263.6" y="251" width="11" height="49" rx="5" style="animation-duration:1.04s;animation-delay:-0.81s"/>
+<rect class="b" x="283.9" y="246" width="11" height="54" rx="5" style="animation-duration:1.69s;animation-delay:-0.99s"/>
+<rect class="b" x="304.2" y="257" width="11" height="43" rx="5" style="animation-duration:0.96s;animation-delay:-0.90s"/>
+<rect class="b" x="324.5" y="239" width="11" height="61" rx="5" style="animation-duration:1.55s;animation-delay:-0.85s"/>
+<rect class="b" x="344.8" y="239" width="11" height="61" rx="5" style="animation-duration:1.03s;animation-delay:-0.33s"/>
+<rect class="b" x="365.1" y="235" width="11" height="65" rx="5" style="animation-duration:1.54s;animation-delay:-1.37s"/>
+<rect class="b" x="385.4" y="239" width="11" height="61" rx="5" style="animation-duration:1.64s;animation-delay:-1.04s"/>
+<rect class="b" x="405.7" y="247" width="11" height="53" rx="5" style="animation-duration:1.50s;animation-delay:-0.51s"/>
+<rect class="b" x="426.0" y="231" width="11" height="69" rx="5" style="animation-duration:0.92s;animation-delay:-0.71s"/>
+<rect class="b" x="446.3" y="245" width="11" height="55" rx="5" style="animation-duration:0.98s;animation-delay:-0.23s"/>
+<rect class="b" x="466.6" y="225" width="11" height="75" rx="5" style="animation-duration:1.15s;animation-delay:-0.04s"/>
+<rect class="b" x="486.9" y="223" width="11" height="77" rx="5" style="animation-duration:1.42s;animation-delay:-0.98s"/>
+<rect class="b" x="507.2" y="222" width="11" height="78" rx="5" style="animation-duration:1.74s;animation-delay:-0.22s"/>
+<rect class="b" x="527.5" y="242" width="11" height="58" rx="5" style="animation-duration:1.30s;animation-delay:-0.16s"/>
+<rect class="b" x="547.8" y="217" width="11" height="83" rx="5" style="animation-duration:1.28s;animation-delay:-0.46s"/>
+<rect class="b" x="568.1" y="232" width="11" height="68" rx="5" style="animation-duration:1.07s;animation-delay:-0.50s"/>
+<rect class="b" x="588.4" y="228" width="11" height="72" rx="5" style="animation-duration:1.71s;animation-delay:-0.89s"/>
+<rect class="b" x="608.7" y="237" width="11" height="63" rx="5" style="animation-duration:1.41s;animation-delay:-0.40s"/>
+<rect class="b" x="629.0" y="232" width="11" height="68" rx="5" style="animation-duration:1.48s;animation-delay:-0.73s"/>
+<rect class="b" x="649.3" y="237" width="11" height="63" rx="5" style="animation-duration:1.09s;animation-delay:-1.29s"/>
+<rect class="b" x="669.6" y="238" width="11" height="62" rx="5" style="animation-duration:1.80s;animation-delay:-1.47s"/>
+<rect class="b" x="689.9" y="231" width="11" height="69" rx="5" style="animation-duration:1.03s;animation-delay:-0.66s"/>
+<rect class="b" x="710.2" y="229" width="11" height="71" rx="5" style="animation-duration:0.91s;animation-delay:-0.86s"/>
+<rect class="b" x="730.5" y="229" width="11" height="71" rx="5" style="animation-duration:0.97s;animation-delay:-1.16s"/>
+<rect class="b" x="750.8" y="224" width="11" height="76" rx="5" style="animation-duration:1.36s;animation-delay:-0.56s"/>
+<rect class="b" x="771.1" y="231" width="11" height="69" rx="5" style="animation-duration:1.17s;animation-delay:-0.36s"/>
+<rect class="b" x="791.4" y="248" width="11" height="52" rx="5" style="animation-duration:1.20s;animation-delay:-1.24s"/>
+<rect class="b" x="811.7" y="246" width="11" height="54" rx="5" style="animation-duration:1.47s;animation-delay:-0.28s"/>
+<rect class="b" x="832.0" y="237" width="11" height="63" rx="5" style="animation-duration:1.46s;animation-delay:-1.07s"/>
+<rect class="b" x="852.3" y="235" width="11" height="65" rx="5" style="animation-duration:1.30s;animation-delay:-1.39s"/>
+<rect class="b" x="872.6" y="251" width="11" height="49" rx="5" style="animation-duration:1.43s;animation-delay:-1.09s"/>
+<rect class="b" x="892.9" y="250" width="11" height="50" rx="5" style="animation-duration:1.71s;animation-delay:-0.66s"/>
+<rect class="b" x="913.2" y="255" width="11" height="45" rx="5" style="animation-duration:1.29s;animation-delay:-0.43s"/>
+<rect class="b" x="933.5" y="244" width="11" height="56" rx="5" style="animation-duration:1.66s;animation-delay:-0.27s"/>
+<rect class="b" x="953.8" y="249" width="11" height="51" rx="5" style="animation-duration:1.73s;animation-delay:-1.23s"/>
+<rect class="b" x="974.1" y="251" width="11" height="49" rx="5" style="animation-duration:1.29s;animation-delay:-0.09s"/>
+<rect class="b" x="994.4" y="253" width="11" height="47" rx="5" style="animation-duration:1.60s;animation-delay:-0.52s"/>
+<rect class="b" x="1014.7" y="264" width="11" height="36" rx="5" style="animation-duration:1.06s;animation-delay:-1.30s"/>
+<rect class="b" x="1035.0" y="269" width="11" height="31" rx="5" style="animation-duration:0.94s;animation-delay:-0.55s"/>
+<rect class="b" x="1055.3" y="264" width="11" height="36" rx="5" style="animation-duration:1.70s;animation-delay:-0.78s"/>
+<rect class="b" x="1075.6" y="267" width="11" height="33" rx="5" style="animation-duration:1.61s;animation-delay:-0.85s"/>
+<rect class="b" x="1095.9" y="270" width="11" height="30" rx="5" style="animation-duration:1.26s;animation-delay:-0.74s"/>
+<rect class="b" x="1116.2" y="276" width="11" height="24" rx="5" style="animation-duration:1.34s;animation-delay:-0.92s"/>
+<rect class="b" x="1136.5" y="274" width="11" height="26" rx="5" style="animation-duration:1.31s;animation-delay:-1.30s"/>
+<rect class="b" x="1156.8" y="277" width="11" height="23" rx="5" style="animation-duration:1.04s;animation-delay:-0.74s"/>
+<rect class="b" x="1177.1" y="279" width="11" height="21" rx="5" style="animation-duration:1.24s;animation-delay:-1.06s"/>
+<rect class="b" x="1197.4" y="281" width="11" height="19" rx="5" style="animation-duration:1.57s;animation-delay:-0.29s"/>
+<rect class="b" x="1217.7" y="282" width="11" height="18" rx="5" style="animation-duration:1.68s;animation-delay:-0.99s"/>
+<text x="620" y="126" font-size="92" font-weight="700" fill="url(#t)">CSC Customs</text>
+<text x="620" y="176" font-size="27" fill="#E9E1FB">Relógio, dock, barra de tarefas e visualizador de áudio para o Windows 11</text></g>
+</svg>
