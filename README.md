@@ -28,7 +28,15 @@ O **CSC Customs** muda a cara da área de trabalho sem mudar os arquivos do Wind
 <p align="center">
   <img src="imagens/inicio.png" width="49%" alt="Tela inicial do CSC Customs">
   <img src="imagens/dock.png" width="49%" alt="Opções da dock">
+  <img src="imagens/barra.png" width="49%" alt="Estilos da barra de tarefas por monitor">
+  <img src="imagens/claro.png" width="49%" alt="Tela inicial no tema claro">
 </p>
+
+## 🕒 Relógio
+
+Doze temas prontos. A fonte, as cores e o lugar na tela são seus.
+
+<p align="center"><img src="imagens/relogio.png" width="100%" alt="Os doze temas do relógio"></p>
 
 ## 🎵 SoundWave
 
@@ -37,6 +45,8 @@ O **CSC Customs** muda a cara da área de trabalho sem mudar os arquivos do Wind
 <p align="center">
   <img src="imagens/malha.png" width="49%" alt="SoundWave na forma Malha">
   <img src="imagens/prisma.png" width="49%" alt="SoundWave na forma Prisma">
+  <img src="imagens/girassol.png" width="49%" alt="SoundWave na forma Girassol">
+  <img src="imagens/montanhas.png" width="49%" alt="SoundWave na forma Montanhas">
 </p>
 
 O som é analisado no próprio computador, em tempo real. Nada é gravado.
