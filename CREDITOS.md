@@ -18,8 +18,12 @@ na pasta `codigo-da-barra` do repositório.
 ## NAudio
 `NAudio.dll` 1.10.0, © Mark Heath e colaboradores, sob a Microsoft Public License. Licença: `lib/NAudio-LICENSE.txt`
 
-## Comfortaa
-Fonte Comfortaa, sob a SIL Open Font License 1.1. Licença: `assets/fonts/Comfortaa-OFL.txt`
+## Fontes
+Comfortaa, Montserrat e Quicksand, sob a SIL Open Font License 1.1. Licenças: `assets/fonts/Comfortaa-OFL.txt`,
+`assets/fonts/Montserrat-OFL.txt` e `assets/fonts/Quicksand-OFL.txt`
+
+## Open-Meteo
+O clima do relógio vem do Open-Meteo.com, com dados sob a licença CC BY 4.0. https://open-meteo.com
 
 ## Inno Setup
 O instalador é feito com o Inno Setup, de Jordan Russell e Martijn Laan. https://jrsoftware.org/isinfo.php
