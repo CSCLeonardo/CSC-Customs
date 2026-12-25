@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/fase-testes-00B8BB?style=for-the-badge" alt="Fase de testes">
 </p>
 
-<p align="center"><b><a href="../../releases/latest">⬇️ Baixar a versão mais recente</a></b> · <a href="../../issues/new">🐞 Contar um problema</a> · <a href="CREDITOS.md">💜 Créditos</a></p>
+<p align="center"><b><a href="../../releases">📝 Ver as atualizações</a></b> · <a href="../../issues/new">🐞 Contar um problema</a> · <a href="CREDITOS.md">💜 Créditos</a></p>
 
 O **CSC Customs** muda a cara da área de trabalho sem mudar os arquivos do Windows. Você liga só o que quiser, e cada parte tem as próprias cores, posição e efeitos.
 
@@ -17,10 +17,11 @@ O **CSC Customs** muda a cara da área de trabalho sem mudar os arquivos do Wind
 
 | | |
 |---|---|
-| 🕒 **Relógio** | Vários temas na área de trabalho, com cores, sombras, escala e posição por monitor. |
-| 🚀 **Dock** | Atalhos com ampliação ao passar o mouse. Arraste para adicionar, ordenar ou remover. |
+| 🕒 **Relógio** | Doze temas na área de trabalho, no lugar que você quiser. Também mostra outra cidade, o clima e a música tocando. |
+| 🚀 **Dock** | Atalhos com ampliação ao passar o mouse. Arraste para adicionar, ordenar ou remover. Pode se esconder sozinha. |
 | 🎨 **Barra de tarefas** | Transparente, opaca, desfocada ou em acrílico, com um estilo para cada situação e monitor. |
-| 🎵 **SoundWave** | Visualizador que reage ao som do computador, com sete formas, em um ou mais monitores. |
+| 🎵 **SoundWave** | Visualizador que reage ao som do computador, com dez formas, em um ou mais monitores. |
+| 🌈 **Cores do papel de parede** | Relógio, dock, barra e SoundWave podem seguir as cores da imagem, parada ou animada. |
 | ⚙️ **Desempenho** | Limite de quadros e pausa automática em jogos, tela cheia, bateria e janela maximizada. |
 | 💾 **Perfis** | Salve, duplique, importe e exporte todas as configurações. |
 
@@ -31,7 +32,7 @@ O **CSC Customs** muda a cara da área de trabalho sem mudar os arquivos do Wind
 
 ## 🎵 SoundWave
 
-**Circular**, **Linear**, **Espelhado**, **Onda**, **Malha**, **Prisma** e **Trap Nation** (modelos Clássico e Moderno).
+**Circular**, **Linear**, **Espelhado**, **Onda**, **Malha**, **Prisma**, **Trap Nation** (modelos Clássico e Moderno), **Cordas**, **Girassol** e **Montanhas**.
 
 <p align="center">
   <img src="imagens/malha.png" width="49%" alt="SoundWave na forma Malha">
@@ -42,28 +43,24 @@ O som é analisado no próprio computador, em tempo real. Nada é gravado.
 
 <img src="imagens/linha.svg" width="100%" height="4" alt="">
 
-## 📦 Como instalar
+## 📦 Requisitos
 
-1. Abra a [página da versão mais recente](../../releases/latest) e baixe o arquivo **CSC Customs Installer**.
-2. Execute o instalador. Ele **não pede privilégio de administrador**.
-3. Aceite a pasta sugerida ou clique em **Procurar** para escolher outra.
+Os instaladores não estão disponíveis para baixar aqui por enquanto. Esta página mostra o que mudou em cada versão.
 
-> [!NOTE]
-> O instalador ainda não tem assinatura digital, então o Windows pode mostrar "O Windows protegeu o computador". Se você baixou desta página, clique em **Mais informações** e depois em **Executar assim mesmo**. Para conferir o arquivo, compare o SHA-256 dele com o que o GitHub mostra na versão.
-
-**Requisitos:** Windows 11 de 64 bits. Não precisa instalar mais nada.
+Windows 11 de 64 bits. Não precisa instalar mais nada.
 
 ## 🔄 Atualizações
 
-Ao abrir, o aplicativo consulta esta página para saber se há uma versão nova e avisa. Nada é instalado sem você clicar. Em **Configurações > Atualizações** dá para procurar na hora ou desligar a busca.
-
-O arquivo baixado só é executado se tiver exatamente o tamanho e o SHA-256 publicados pelo GitHub.
+Ao abrir, o aplicativo consulta esta página para saber se há uma versão nova e avisa. Por enquanto, o aviso abre esta página, com o que mudou. Em **Configurações > Atualizações** dá para procurar na hora ou desligar a busca.
 
 ## 🔒 Privacidade
 
 - Sem conta, sem anúncios e sem coleta de dados.
-- A única conexão é com o GitHub, para as atualizações, e a busca automática pode ser desligada.
+- O programa consulta o GitHub para as atualizações, e a busca automática pode ser desligada.
+- O clima vem desligado. Quando você escolhe uma cidade, o programa envia a posição dela ao [Open-Meteo](https://open-meteo.com). O serviço recebe também o seu IP, como qualquer site.
+- A música que está tocando é lida só no seu computador.
 - As configurações ficam na pasta do programa, no seu computador.
+- Com **Seguir as cores do papel de parede** ligada, a imagem é medida só na memória. Ela não é salva nem enviada.
 
 ## ❓ Dúvidas comuns
 
@@ -92,7 +89,7 @@ Sugestões também são bem-vindas.
 
 A forma **Trap Nation** é uma homenagem de fã ao visualizador do canal [Trap Nation](https://www.youtube.com/@TrapNation). O nome e a marca pertencem aos seus donos, e este projeto **não é afiliado nem aprovado** por eles. O CSC Customs é gratuito, e essa forma não fará parte de nenhuma versão paga.
 
-A barra de tarefas usa um componente do [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) (GPLv3), e o áudio usa o [NAudio](https://github.com/naudio/NAudio) (Ms-PL). A lista completa está em [CREDITOS.md](CREDITOS.md).
+A barra de tarefas usa um componente do [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) (GPLv3), e o áudio usa o [NAudio](https://github.com/naudio/NAudio) (Ms-PL). O clima usa dados do [Open-Meteo](https://open-meteo.com) (CC BY 4.0). A lista completa está em [CREDITOS.md](CREDITOS.md).
 
 ## 📄 Licença
 
